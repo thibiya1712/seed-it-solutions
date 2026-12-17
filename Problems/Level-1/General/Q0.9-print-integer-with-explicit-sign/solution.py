@@ -16,7 +16,7 @@ import sys
 
 def main():
     n=int(input())
-    print(f"{n:+d}")
+    print(f"{n:+}")
     pass
 
 if __name__ == '__main__':
