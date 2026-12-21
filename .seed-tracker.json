@@ -344,8 +344,21 @@
       ],
       "folderPath": "Problems/Level-1/Math/Q0.37-leap-year-checker",
       "lastSolvedAt": "2026-12-21T13:44:10.832Z"
+    },
+    "Q0.43": {
+      "questionId": "Q0.43",
+      "title": "Student Pass or Fail Status",
+      "level": 1,
+      "category": "Math",
+      "difficulty": "Beginner",
+      "language": "python",
+      "languages": [
+        "python"
+      ],
+      "folderPath": "Problems/Level-1/Math/Q0.43-student-pass-or-fail-status",
+      "lastSolvedAt": "2026-12-21T13:45:30.424Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-21T13:44:10.832Z"
+  "lastSynced": "2026-12-21T13:45:30.424Z"
 }
