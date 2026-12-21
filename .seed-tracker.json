@@ -331,8 +331,21 @@
       ],
       "folderPath": "Problems/Level-1/Math/Q0.36-divisibility-by-3-and-5-hi-hello",
       "lastSolvedAt": "2026-12-21T13:35:55.411Z"
+    },
+    "Q0.37": {
+      "questionId": "Q0.37",
+      "title": "Leap Year Checker",
+      "level": 1,
+      "category": "Math",
+      "difficulty": "Beginner",
+      "language": "python",
+      "languages": [
+        "python"
+      ],
+      "folderPath": "Problems/Level-1/Math/Q0.37-leap-year-checker",
+      "lastSolvedAt": "2026-12-21T13:44:10.832Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-21T13:35:55.411Z"
+  "lastSynced": "2026-12-21T13:44:10.832Z"
 }
