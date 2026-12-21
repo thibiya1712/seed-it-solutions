@@ -305,8 +305,21 @@
       ],
       "folderPath": "Problems/Level-1/Math/Q0.25-scan-string-and-calculate-length",
       "lastSolvedAt": "2026-12-21T13:24:36.870Z"
+    },
+    "Q0.26": {
+      "questionId": "Q0.26",
+      "title": "Scan String Until Lowercase Letter",
+      "level": 1,
+      "category": "Math",
+      "difficulty": "Beginner",
+      "language": "python",
+      "languages": [
+        "python"
+      ],
+      "folderPath": "Problems/Level-1/Math/Q0.26-scan-string-until-lowercase-letter",
+      "lastSolvedAt": "2026-12-21T13:27:43.233Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-21T13:24:36.871Z"
+  "lastSynced": "2026-12-21T13:27:43.233Z"
 }
