@@ -318,8 +318,21 @@
       ],
       "folderPath": "Problems/Level-1/Math/Q0.26-scan-string-until-lowercase-letter",
       "lastSolvedAt": "2026-12-21T13:27:43.233Z"
+    },
+    "Q0.36": {
+      "questionId": "Q0.36",
+      "title": "Divisibility by 3 and 5 (Hi-Hello)",
+      "level": 1,
+      "category": "Math",
+      "difficulty": "Beginner",
+      "language": "python",
+      "languages": [
+        "python"
+      ],
+      "folderPath": "Problems/Level-1/Math/Q0.36-divisibility-by-3-and-5-hi-hello",
+      "lastSolvedAt": "2026-12-21T13:35:55.411Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-21T13:27:43.233Z"
+  "lastSynced": "2026-12-21T13:35:55.411Z"
 }
