@@ -292,8 +292,21 @@
       ],
       "folderPath": "Problems/Level-1/Math/Q0.24-maximum-of-two-numbers-using-ternary",
       "lastSolvedAt": "2026-12-21T13:22:42.932Z"
+    },
+    "Q0.25": {
+      "questionId": "Q0.25",
+      "title": "Scan String and Calculate Length",
+      "level": 1,
+      "category": "Math",
+      "difficulty": "Beginner",
+      "language": "python",
+      "languages": [
+        "python"
+      ],
+      "folderPath": "Problems/Level-1/Math/Q0.25-scan-string-and-calculate-length",
+      "lastSolvedAt": "2026-12-21T13:24:36.870Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-21T13:22:42.932Z"
+  "lastSynced": "2026-12-21T13:24:36.871Z"
 }
