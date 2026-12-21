@@ -4,17 +4,18 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 ## Progress & Statistics
 
-![Total Solved](https://img.shields.io/badge/Solved-27%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-12-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-15-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-0-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
+![Total Solved](https://img.shields.io/badge/Solved-28%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-13-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-15-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-0-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
 
 ### Languages Breakdown
 
-- **PYTHON**: 24 solutions
+- **PYTHON**: 25 solutions
 - **CODE**: 3 solutions
 
 ## Recent Activity
 
 | Date | Problem | Level | Category | Difficulty | Language | Solution |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: |
+| 2026-12-21 | [Q0.52 - Print Numbers from 1 to N](./Problems/Level-1/Math/Q0.52-print-numbers-from-1-to-n) | Level 1 | Math | `Beginner` | python | [View](./Problems/Level-1/Math/Q0.52-print-numbers-from-1-to-n) |
 | 2026-12-21 | [Q0.51 - Check Odd or Even Without Arithmetic Operators](./Problems/Level-1/Math/Q0.51-check-odd-or-even-without-arithmetic-operators) | Level 1 | Math | `Beginner` | python | [View](./Problems/Level-1/Math/Q0.51-check-odd-or-even-without-arithmetic-operators) |
 | 2026-12-21 | [Q0.43 - Student Pass or Fail Status](./Problems/Level-1/Math/Q0.43-student-pass-or-fail-status) | Level 1 | Math | `Beginner` | python | [View](./Problems/Level-1/Math/Q0.43-student-pass-or-fail-status) |
 | 2026-12-21 | [Q0.37 - Leap Year Checker](./Problems/Level-1/Math/Q0.37-leap-year-checker) | Level 1 | Math | `Beginner` | python | [View](./Problems/Level-1/Math/Q0.37-leap-year-checker) |
@@ -39,12 +40,11 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 | 2026-12-17 | [Q0.3 - Print Percent Symbols](./Problems/Level-1/General/Q0.3-print-percent-symbols) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.3-print-percent-symbols) |
 | 2026-12-17 | [Q0.5 - Read and Print Integer](./Problems/Level-1/General/Q0.5-read-and-print-integer) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.5-read-and-print-integer) |
 | 2026-12-16 | [Q0.12 - Product of Two Integers](./Problems/Level-1/General/Q0.12-product-of-two-integers) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.12-product-of-two-integers) |
-| 2026-12-16 | [Q0.2 - Print Newline Escape Sequence](./Problems/Level-1/General/Q0.2-print-newline-escape-sequence) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.2-print-newline-escape-sequence) |
 
 ## Problem Index by Level
 
 <details open>
-<summary><b>Level 1 (27 Problems)</b></summary>
+<summary><b>Level 1 (28 Problems)</b></summary>
 
 - [Q0.1 — Print Formatted Welcome Message](./Problems/Level-1/Math/Q0.1-print-formatted-welcome-message) `Beginner` · python
 - [Q0.2 — Print Newline Escape Sequence](./Problems/Level-1/General/Q0.2-print-newline-escape-sequence) `Easy` · python
@@ -73,6 +73,7 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 - [Q0.43 — Student Pass or Fail Status](./Problems/Level-1/Math/Q0.43-student-pass-or-fail-status) `Beginner` · python
 - [Q0.44 — Valid Triangle by Three Sides](./Problems/Level-1/General/Q0.44-valid-triangle-by-three-sides) `Easy` · python
 - [Q0.51 — Check Odd or Even Without Arithmetic Operators](./Problems/Level-1/Math/Q0.51-check-odd-or-even-without-arithmetic-operators) `Beginner` · python
+- [Q0.52 — Print Numbers from 1 to N](./Problems/Level-1/Math/Q0.52-print-numbers-from-1-to-n) `Beginner` · python
 
 </details>
 
