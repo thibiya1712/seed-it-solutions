@@ -461,8 +461,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.268-swap-first-and-last-words-in-sentence",
       "lastSolvedAt": "2026-12-25T04:27:56.329Z"
+    },
+    "Q0.271": {
+      "questionId": "Q0.271",
+      "title": "Print Duplicate Characters in String",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "python",
+      "languages": [
+        "python"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.271-print-duplicate-characters-in-string",
+      "lastSolvedAt": "2026-12-28T13:00:18.572Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-25T04:27:56.329Z"
+  "lastSynced": "2026-12-28T13:00:18.572Z"
 }
