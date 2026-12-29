@@ -4,17 +4,18 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 ## Progress & Statistics
 
-![Total Solved](https://img.shields.io/badge/Solved-37%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-14-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-23-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-0-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
+![Total Solved](https://img.shields.io/badge/Solved-38%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-15-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-23-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-0-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
 
 ### Languages Breakdown
 
-- **PYTHON**: 34 solutions
+- **PYTHON**: 35 solutions
 - **CODE**: 3 solutions
 
 ## Recent Activity
 
 | Date | Problem | Level | Category | Difficulty | Language | Solution |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: |
+| 2026-12-29 | [Q0.30 - Sort Four Integers](./Problems/Level-1/Math/Q0.30-sort-four-integers) | Level 1 | Math | `Beginner` | python | [View](./Problems/Level-1/Math/Q0.30-sort-four-integers) |
 | 2026-12-29 | [Q0.233 - Count Elements Greater Than All Prior Elements](./Problems/Level-1/General/Q0.233-count-elements-greater-than-all-prior-elements) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.233-count-elements-greater-than-all-prior-elements) |
 | 2026-12-28 | [Q0.278 - Reverse Odd Length Words in Sentence](./Problems/Level-1/General/Q0.278-reverse-odd-length-words-in-sentence) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.278-reverse-odd-length-words-in-sentence) |
 | 2026-12-28 | [Q0.271 - Print Duplicate Characters in String](./Problems/Level-1/General/Q0.271-print-duplicate-characters-in-string) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.271-print-duplicate-characters-in-string) |
@@ -39,12 +40,11 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 | 2026-12-18 | [Q0.8 - Read and Print Message](./Problems/Level-1/Math/Q0.8-read-and-print-message) | Level 1 | Math | `Beginner` | code | [View](./Problems/Level-1/Math/Q0.8-read-and-print-message) |
 | 2026-12-18 | [Q0.6 - Read and Print Character](./Problems/Level-1/Math/Q0.6-read-and-print-character) | Level 1 | Math | `Beginner` | code | [View](./Problems/Level-1/Math/Q0.6-read-and-print-character) |
 | 2026-12-17 | [Q0.16 - Zero Padded Integer Formatting](./Problems/Level-1/General/Q0.16-zero-padded-integer-formatting) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.16-zero-padded-integer-formatting) |
-| 2026-12-17 | [Q0.14 - ASCII Code to Character](./Problems/Level-1/General/Q0.14-ascii-code-to-character) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.14-ascii-code-to-character) |
 
 ## Problem Index by Level
 
 <details open>
-<summary><b>Level 1 (37 Problems)</b></summary>
+<summary><b>Level 1 (38 Problems)</b></summary>
 
 - [Q0.1 — Print Formatted Welcome Message](./Problems/Level-1/Math/Q0.1-print-formatted-welcome-message) `Beginner` · python
 - [Q0.2 — Print Newline Escape Sequence](./Problems/Level-1/General/Q0.2-print-newline-escape-sequence) `Easy` · python
@@ -67,6 +67,7 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 - [Q0.25 — Scan String and Calculate Length](./Problems/Level-1/Math/Q0.25-scan-string-and-calculate-length) `Beginner` · python
 - [Q0.26 — Scan String Until Lowercase Letter](./Problems/Level-1/Math/Q0.26-scan-string-until-lowercase-letter) `Beginner` · python
 - [Q0.29 — Sort Three Integers](./Problems/Level-1/General/Q0.29-sort-three-integers) `Easy` · python
+- [Q0.30 — Sort Four Integers](./Problems/Level-1/Math/Q0.30-sort-four-integers) `Beginner` · python
 - [Q0.32 — Odd or Even Parity Check](./Problems/Level-1/General/Q0.32-odd-or-even-parity-check) `Easy` · python
 - [Q0.36 — Divisibility by 3 and 5 (Hi-Hello)](./Problems/Level-1/Math/Q0.36-divisibility-by-3-and-5-hi-hello) `Beginner` · python
 - [Q0.37 — Leap Year Checker](./Problems/Level-1/Math/Q0.37-leap-year-checker) `Beginner` · python
