@@ -539,8 +539,21 @@
       ],
       "folderPath": "Problems/Level-1/Math/Q0.34-check-positive-negative-or-zero",
       "lastSolvedAt": "2026-12-29T13:13:11.039Z"
+    },
+    "Q0.38": {
+      "questionId": "Q0.38",
+      "title": "Validate Time Format HH:MM:SS",
+      "level": 1,
+      "category": "Math",
+      "difficulty": "Beginner",
+      "language": "python",
+      "languages": [
+        "python"
+      ],
+      "folderPath": "Problems/Level-1/Math/Q0.38-validate-time-format-hh-mm-ss",
+      "lastSolvedAt": "2026-12-29T13:20:18.242Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-29T13:13:11.039Z"
+  "lastSynced": "2026-12-29T13:20:18.242Z"
 }
