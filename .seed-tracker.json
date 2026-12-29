@@ -500,8 +500,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.233-count-elements-greater-than-all-prior-elements",
       "lastSolvedAt": "2026-12-29T12:55:38.188Z"
+    },
+    "Q0.30": {
+      "questionId": "Q0.30",
+      "title": "Sort Four Integers",
+      "level": 1,
+      "category": "Math",
+      "difficulty": "Beginner",
+      "language": "python",
+      "languages": [
+        "python"
+      ],
+      "folderPath": "Problems/Level-1/Math/Q0.30-sort-four-integers",
+      "lastSolvedAt": "2026-12-29T13:06:26.297Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-29T12:55:38.188Z"
+  "lastSynced": "2026-12-29T13:06:26.297Z"
 }
