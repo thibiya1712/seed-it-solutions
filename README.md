@@ -4,17 +4,18 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 ## Progress & Statistics
 
-![Total Solved](https://img.shields.io/badge/Solved-41%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-18-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-23-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-0-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
+![Total Solved](https://img.shields.io/badge/Solved-42%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-18-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-24-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-0-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
 
 ### Languages Breakdown
 
-- **PYTHON**: 38 solutions
+- **PYTHON**: 39 solutions
 - **CODE**: 3 solutions
 
 ## Recent Activity
 
 | Date | Problem | Level | Category | Difficulty | Language | Solution |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: |
+| 2026-12-30 | [Q0.323 - Top K Frequent Elements](./Problems/Level-1/General/Q0.323-top-k-frequent-elements) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.323-top-k-frequent-elements) |
 | 2026-12-29 | [Q0.38 - Validate Time Format HH:MM:SS](./Problems/Level-1/Math/Q0.38-validate-time-format-hh-mm-ss) | Level 1 | Math | `Beginner` | python | [View](./Problems/Level-1/Math/Q0.38-validate-time-format-hh-mm-ss) |
 | 2026-12-29 | [Q0.34 - Check Positive, Negative, or Zero](./Problems/Level-1/Math/Q0.34-check-positive-negative-or-zero) | Level 1 | Math | `Beginner` | python | [View](./Problems/Level-1/Math/Q0.34-check-positive-negative-or-zero) |
 | 2026-12-29 | [Q0.33 - Check if Two Numbers are Equal](./Problems/Level-1/Math/Q0.33-check-if-two-numbers-are-equal) | Level 1 | Math | `Beginner` | python | [View](./Problems/Level-1/Math/Q0.33-check-if-two-numbers-are-equal) |
@@ -39,12 +40,11 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 | 2026-12-18 | [Q0.29 - Sort Three Integers](./Problems/Level-1/General/Q0.29-sort-three-integers) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.29-sort-three-integers) |
 | 2026-12-18 | [Q0.32 - Odd or Even Parity Check](./Problems/Level-1/General/Q0.32-odd-or-even-parity-check) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.32-odd-or-even-parity-check) |
 | 2026-12-18 | [Q0.44 - Valid Triangle by Three Sides](./Problems/Level-1/General/Q0.44-valid-triangle-by-three-sides) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.44-valid-triangle-by-three-sides) |
-| 2026-12-18 | [Q0.19 - Print Single Percent Sign](./Problems/Level-1/Math/Q0.19-print-single-percent-sign) | Level 1 | Math | `Beginner` | code | [View](./Problems/Level-1/Math/Q0.19-print-single-percent-sign) |
 
 ## Problem Index by Level
 
 <details open>
-<summary><b>Level 1 (41 Problems)</b></summary>
+<summary><b>Level 1 (42 Problems)</b></summary>
 
 - [Q0.1 — Print Formatted Welcome Message](./Problems/Level-1/Math/Q0.1-print-formatted-welcome-message) `Beginner` · python
 - [Q0.2 — Print Newline Escape Sequence](./Problems/Level-1/General/Q0.2-print-newline-escape-sequence) `Easy` · python
@@ -87,6 +87,7 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 - [Q0.268 — Swap First and Last Words in Sentence](./Problems/Level-1/General/Q0.268-swap-first-and-last-words-in-sentence) `Easy` · python
 - [Q0.271 — Print Duplicate Characters in String](./Problems/Level-1/General/Q0.271-print-duplicate-characters-in-string) `Easy` · python
 - [Q0.278 — Reverse Odd Length Words in Sentence](./Problems/Level-1/General/Q0.278-reverse-odd-length-words-in-sentence) `Easy` · python
+- [Q0.323 — Top K Frequent Elements](./Problems/Level-1/General/Q0.323-top-k-frequent-elements) `Easy` · python
 
 </details>
 
